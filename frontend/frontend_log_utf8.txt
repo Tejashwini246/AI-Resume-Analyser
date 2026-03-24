@@ -1,0 +1,32 @@
+﻿node.exe : npm error 
+Missing script: "dev"
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Users\SHOBHA 
+SANKAR\AppData\ ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (npm error Mis   
+ sing script: "dev"    
+:String) [], Remot    
+eException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+npm error
+npm error To see a 
+list of scripts, run:
+npm error   npm run
+npm error A complete 
+log of this run can be 
+found in: 
+C:\Users\SHOBHA SANKAR\
+AppData\Local\npm-cache
+\_logs\2026-03-09T08_23
+_34_961Z-debug-0.log

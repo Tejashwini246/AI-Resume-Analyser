@@ -1,0 +1,88 @@
+﻿[dotenv@17.2.3] injecting env (3) from .env -- tip: ≡ƒæÑ sync secrets across teammates & machines: https://dotenvx.com/ops
+node : node:internal/mo
+dules/cjs/loader:1459
+At line:1 char:1
++ node server.js > 
+server_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : 
+NotSpecified    : 
+(node:internal/mo    
+dules/cjs/loader:14    
+59:String) [], Remo    
+teException
+    + 
+FullyQualifiedErr    
+orId : NativeComman    
+dError
+ 
+  throw err;
+  ^
+
+Error: Cannot find 
+module 'multer'
+Require stack:
+- C:\Users\SHOBHA SANKA
+R\OneDrive\Desktop\All\
+AI Resume Analyzer\back
+end\routes\resume.js
+- C:\Users\SHOBHA SANKA
+R\OneDrive\Desktop\All\
+AI Resume Analyzer\back
+end\server.js
+    at Module._resolveF
+ilename (node:internal/
+modules/cjs/loader:1456
+:15)
+    at 
+defaultResolveImpl (nod
+e:internal/modules/cjs/
+loader:1066:19)
+    at 
+resolveForCJSWithHooks 
+(node:internal/modules/
+cjs/loader:1071:22)
+    at Module._load (no
+de:internal/modules/cjs
+/loader:1242:25)
+    at wrapModuleLoad (
+node:internal/modules/c
+js/loader:255:19)
+    at Module.require (
+node:internal/modules/c
+js/loader:1556:12)
+    at require (node:in
+ternal/modules/helpers:
+152:16)
+    at 
+Object.<anonymous> 
+(C:\Users\SHOBHA SANKAR
+\OneDrive\Desktop\All\A
+I Resume Analyzer\backe
+nd\routes\resume.js:2:1
+6)
+    at Module._compile 
+(node:internal/modules/
+cjs/loader:1812:14)
+    at Object..js (node
+:internal/modules/cjs/l
+oader:1943:10) {
+  code: 
+'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\SHOBHA 
+SANKAR\\OneDrive\\Deskt
+op\\All\\AI Resume Anal
+yzer\\backend\\routes\\
+resume.js',
+    'C:\\Users\\SHOBHA 
+SANKAR\\OneDrive\\Deskt
+op\\All\\AI Resume Anal
+yzer\\backend\\server.j
+s'
+  ]
+}
+
+Node.js v24.14.0

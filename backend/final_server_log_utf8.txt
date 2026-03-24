@@ -1,0 +1,21 @@
+﻿Server is running on port 5001
+node : MongoDB 
+connection error. 
+Proceeding without 
+database features.
+At line:1 char:1
++ node server.js > 
+final_server_log.txt 
+2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (MongoDB conne   
+ ct...abase feature    
+s.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
